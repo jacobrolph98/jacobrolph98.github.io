@@ -1,0 +1,29 @@
+---
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+.page__content {
+  p, li, dl {
+    font-size: 0.8em;
+  }
+  img {
+    margin-bottom: 1.5em;
+  }
+}
+
+div.highlighter-rouge,
+figure.highlight {
+  pre {
+    line-height: 1.2;
+  }
+}
+
+p > code,
+li > code,
+td > code {
+  font-size: 0.85em;
+}
